@@ -1,8 +1,22 @@
+# Dependencies
 node_modules/
+
+# Build & compiled output
 dist/
+
+# Environment credentials (DO NOT COMMIT .env files)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Playwright Test Reports & Artifacts
 test-results/
 playwright-report/
 blob-report/
 playwright/.cache/
-.env
+
+# Logs
 *.log
+npm-debug.log*
