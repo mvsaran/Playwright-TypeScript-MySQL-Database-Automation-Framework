@@ -1,0 +1,36 @@
+{
+  "name": "playwright-mysql-demo",
+  "version": "1.0.0",
+  "description": "Production-grade Playwright + TypeScript + MySQL Automation Framework for Database Validation",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "db:setup": "ts-node scripts/setupDatabase.ts",
+    "db:reset": "ts-node scripts/setupDatabase.ts",
+    "test:connection": "playwright test tests/connection.spec.ts",
+    "test:crud": "playwright test tests/crud.spec.ts",
+    "test:select": "playwright test tests/select.spec.ts",
+    "test:joins": "playwright test tests/joins.spec.ts",
+    "test:transactions": "playwright test tests/transactions.spec.ts"
+  },
+  "keywords": [
+    "playwright",
+    "mysql",
+    "database-testing",
+    "sdet",
+    "typescript",
+    "automation"
+  ],
+  "author": "Senior SDET",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.45.0",
+    "@types/node": "^20.14.9",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.2"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "mysql2": "^3.10.1"
+  }
+}
